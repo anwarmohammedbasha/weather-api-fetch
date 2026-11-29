@@ -1,0 +1,53 @@
+{
+  "location": {
+    "name": "Mumbai",
+    "region": "Maharashtra",
+    "country": "India",
+    "lat": 18.975,
+    "lon": 72.826,
+    "tz_id": "Asia/Kolkata",
+    "localtime_epoch": 1795980893,
+    "localtime": "2026-11-30 01:04"
+  },
+  "current": {
+    "last_updated_epoch": 1795980600,
+    "last_updated": "2026-11-30 01:00",
+    "temp_c": 25.5,
+    "temp_f": 77.8,
+    "is_day": 0,
+    "condition": {
+      "text": "Partly Cloudy",
+      "icon": "//cdn.weatherapi.com/weather/64x64/night/116.png",
+      "code": 1003
+    },
+    "wind_mph": 3.1,
+    "wind_kph": 5.0,
+    "wind_degree": 53,
+    "wind_dir": "NE",
+    "pressure_mb": 1015.0,
+    "pressure_in": 29.97,
+    "precip_mm": 0.0,
+    "precip_in": 0.0,
+    "humidity": 71,
+    "cloud": 44,
+    "feelslike_c": 27.8,
+    "feelslike_f": 82.0,
+    "windchill_c": 25.5,
+    "windchill_f": 77.8,
+    "heatindex_c": 27.2,
+    "heatindex_f": 80.9,
+    "dewpoint_c": 19.9,
+    "dewpoint_f": 67.8,
+    "vis_km": 6.8,
+    "vis_miles": 4.0,
+    "uv": 0.0,
+    "gust_mph": 4.5,
+    "gust_kph": 7.3,
+    "will_it_rain": 0,
+    "chance_of_rain": 9,
+    "will_it_snow": 0,
+    "chance_of_snow": 0,
+    "wetbulb_c": 21.6,
+    "wetbulb_f": 70.9
+  }
+}
