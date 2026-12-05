@@ -1,0 +1,53 @@
+{
+  "location": {
+    "name": "Delhi",
+    "region": "Ontario",
+    "country": "Canada",
+    "lat": 42.85,
+    "lon": -80.5,
+    "tz_id": "America/Toronto",
+    "localtime_epoch": 1796481936,
+    "localtime": "2026-12-05 09:45"
+  },
+  "current": {
+    "last_updated_epoch": 1796481000,
+    "last_updated": "2026-12-05 09:30",
+    "temp_c": 10.9,
+    "temp_f": 51.6,
+    "is_day": 1,
+    "condition": {
+      "text": "Patchy rain nearby",
+      "icon": "//cdn.weatherapi.com/weather/64x64/day/176.png",
+      "code": 1063
+    },
+    "wind_mph": 7.8,
+    "wind_kph": 12.6,
+    "wind_degree": 273,
+    "wind_dir": "W",
+    "pressure_mb": 1016.0,
+    "pressure_in": 30.0,
+    "precip_mm": 0.03,
+    "precip_in": 0.0,
+    "humidity": 97,
+    "cloud": 97,
+    "feelslike_c": 9.0,
+    "feelslike_f": 48.2,
+    "windchill_c": 9.3,
+    "windchill_f": 48.7,
+    "heatindex_c": 10.9,
+    "heatindex_f": 51.6,
+    "dewpoint_c": 10.4,
+    "dewpoint_f": 50.6,
+    "vis_km": 10.0,
+    "vis_miles": 6.0,
+    "uv": 0.3,
+    "gust_mph": 16.2,
+    "gust_kph": 26.1,
+    "will_it_rain": 0,
+    "chance_of_rain": 36,
+    "will_it_snow": 0,
+    "chance_of_snow": 0,
+    "wetbulb_c": 10.6,
+    "wetbulb_f": 51.1
+  }
+}
