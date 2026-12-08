@@ -1,0 +1,53 @@
+{
+  "location": {
+    "name": "Bengaluru",
+    "region": "Karnataka",
+    "country": "India",
+    "lat": 12.9833,
+    "lon": 77.5833,
+    "tz_id": "Asia/Kolkata",
+    "localtime_epoch": 1796750181,
+    "localtime": "2026-12-08 22:46"
+  },
+  "current": {
+    "last_updated_epoch": 1796749200,
+    "last_updated": "2026-12-08 22:30",
+    "temp_c": 18.9,
+    "temp_f": 66.0,
+    "is_day": 0,
+    "condition": {
+      "text": "Cloudy",
+      "icon": "//cdn.weatherapi.com/weather/64x64/night/119.png",
+      "code": 1006
+    },
+    "wind_mph": 5.8,
+    "wind_kph": 9.4,
+    "wind_degree": 85,
+    "wind_dir": "E",
+    "pressure_mb": 1016.0,
+    "pressure_in": 30.0,
+    "precip_mm": 0.0,
+    "precip_in": 0.0,
+    "humidity": 62,
+    "cloud": 65,
+    "feelslike_c": 17.5,
+    "feelslike_f": 63.5,
+    "windchill_c": 18.9,
+    "windchill_f": 66.0,
+    "heatindex_c": 18.9,
+    "heatindex_f": 66.0,
+    "dewpoint_c": 11.4,
+    "dewpoint_f": 52.4,
+    "vis_km": 10.0,
+    "vis_miles": 6.0,
+    "uv": 0.0,
+    "gust_mph": 10.8,
+    "gust_kph": 17.4,
+    "will_it_rain": 0,
+    "chance_of_rain": 9,
+    "will_it_snow": 0,
+    "chance_of_snow": 0,
+    "wetbulb_c": 14.4,
+    "wetbulb_f": 58.0
+  }
+}
