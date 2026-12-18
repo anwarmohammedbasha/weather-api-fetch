@@ -1,0 +1,53 @@
+{
+  "location": {
+    "name": "Kolkata",
+    "region": "West Bengal",
+    "country": "India",
+    "lat": 22.5697,
+    "lon": 88.3697,
+    "tz_id": "Asia/Kolkata",
+    "localtime_epoch": 1797628798,
+    "localtime": "2026-12-19 02:49"
+  },
+  "current": {
+    "last_updated_epoch": 1797628500,
+    "last_updated": "2026-12-19 02:45",
+    "temp_c": 14.0,
+    "temp_f": 57.1,
+    "is_day": 0,
+    "condition": {
+      "text": "Smoke",
+      "icon": "//cdn.weatherapi.com/weather/64x64/night/146.png",
+      "code": 1033
+    },
+    "wind_mph": 5.4,
+    "wind_kph": 8.6,
+    "wind_degree": 354,
+    "wind_dir": "N",
+    "pressure_mb": 1018.0,
+    "pressure_in": 30.07,
+    "precip_mm": 0.0,
+    "precip_in": 0.0,
+    "humidity": 67,
+    "cloud": 51,
+    "feelslike_c": 11.8,
+    "feelslike_f": 53.2,
+    "windchill_c": 13.6,
+    "windchill_f": 56.4,
+    "heatindex_c": 14.0,
+    "heatindex_f": 57.1,
+    "dewpoint_c": 7.9,
+    "dewpoint_f": 46.3,
+    "vis_km": 3.0,
+    "vis_miles": 1.0,
+    "uv": 0.0,
+    "gust_mph": 8.3,
+    "gust_kph": 13.3,
+    "will_it_rain": 0,
+    "chance_of_rain": 9,
+    "will_it_snow": 0,
+    "chance_of_snow": 0,
+    "wetbulb_c": 10.7,
+    "wetbulb_f": 51.3
+  }
+}
