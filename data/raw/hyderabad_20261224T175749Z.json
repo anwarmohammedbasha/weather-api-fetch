@@ -1,0 +1,53 @@
+{
+  "location": {
+    "name": "Hyderabad",
+    "region": "Telangana",
+    "country": "India",
+    "lat": 17.3753,
+    "lon": 78.4744,
+    "tz_id": "Asia/Kolkata",
+    "localtime_epoch": 1798135069,
+    "localtime": "2026-12-24 23:27"
+  },
+  "current": {
+    "last_updated_epoch": 1798134300,
+    "last_updated": "2026-12-24 23:15",
+    "temp_c": 18.7,
+    "temp_f": 65.6,
+    "is_day": 0,
+    "condition": {
+      "text": "Smoky haze",
+      "icon": "//cdn.weatherapi.com/weather/64x64/night/149.png",
+      "code": 1036
+    },
+    "wind_mph": 3.8,
+    "wind_kph": 6.1,
+    "wind_degree": 124,
+    "wind_dir": "SE",
+    "pressure_mb": 1017.0,
+    "pressure_in": 30.03,
+    "precip_mm": 0.0,
+    "precip_in": 0.0,
+    "humidity": 71,
+    "cloud": 40,
+    "feelslike_c": 18.6,
+    "feelslike_f": 65.5,
+    "windchill_c": 18.7,
+    "windchill_f": 65.6,
+    "heatindex_c": 18.7,
+    "heatindex_f": 65.6,
+    "dewpoint_c": 13.4,
+    "dewpoint_f": 56.0,
+    "vis_km": 7.7,
+    "vis_miles": 4.0,
+    "uv": 0.0,
+    "gust_mph": 7.1,
+    "gust_kph": 11.4,
+    "will_it_rain": 0,
+    "chance_of_rain": 9,
+    "will_it_snow": 0,
+    "chance_of_snow": 0,
+    "wetbulb_c": 15.4,
+    "wetbulb_f": 59.8
+  }
+}
