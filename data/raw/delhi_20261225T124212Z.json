@@ -1,0 +1,53 @@
+{
+  "location": {
+    "name": "Delhi",
+    "region": "Ontario",
+    "country": "Canada",
+    "lat": 42.85,
+    "lon": -80.5,
+    "tz_id": "America/Toronto",
+    "localtime_epoch": 1798202532,
+    "localtime": "2026-12-25 07:42"
+  },
+  "current": {
+    "last_updated_epoch": 1798201800,
+    "last_updated": "2026-12-25 07:30",
+    "temp_c": -2.8,
+    "temp_f": 26.9,
+    "is_day": 0,
+    "condition": {
+      "text": "Blowing snow",
+      "icon": "//cdn.weatherapi.com/weather/64x64/night/227.png",
+      "code": 1114
+    },
+    "wind_mph": 17.9,
+    "wind_kph": 28.8,
+    "wind_degree": 259,
+    "wind_dir": "W",
+    "pressure_mb": 1008.0,
+    "pressure_in": 29.76,
+    "precip_mm": 0.04,
+    "precip_in": 0.0,
+    "humidity": 62,
+    "cloud": 74,
+    "feelslike_c": -10.0,
+    "feelslike_f": 14.0,
+    "windchill_c": -10.0,
+    "windchill_f": 13.9,
+    "heatindex_c": -2.8,
+    "heatindex_f": 26.9,
+    "dewpoint_c": -9.1,
+    "dewpoint_f": 15.6,
+    "vis_km": 2.0,
+    "vis_miles": 1.0,
+    "uv": 0.0,
+    "gust_mph": 29.9,
+    "gust_kph": 48.1,
+    "will_it_rain": 0,
+    "chance_of_rain": 0,
+    "will_it_snow": 0,
+    "chance_of_snow": 28,
+    "wetbulb_c": -4.7,
+    "wetbulb_f": 23.5
+  }
+}
