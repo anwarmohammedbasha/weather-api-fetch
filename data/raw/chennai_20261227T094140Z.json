@@ -1,0 +1,53 @@
+{
+  "location": {
+    "name": "Chennai",
+    "region": "Tamil Nadu",
+    "country": "India",
+    "lat": 13.0833,
+    "lon": 80.2833,
+    "tz_id": "Asia/Kolkata",
+    "localtime_epoch": 1798364500,
+    "localtime": "2026-12-27 15:11"
+  },
+  "current": {
+    "last_updated_epoch": 1798363800,
+    "last_updated": "2026-12-27 15:00",
+    "temp_c": 28.2,
+    "temp_f": 82.7,
+    "is_day": 1,
+    "condition": {
+      "text": "Patchy rain nearby",
+      "icon": "//cdn.weatherapi.com/weather/64x64/day/176.png",
+      "code": 1063
+    },
+    "wind_mph": 9.8,
+    "wind_kph": 15.8,
+    "wind_degree": 75,
+    "wind_dir": "ENE",
+    "pressure_mb": 1013.0,
+    "pressure_in": 29.91,
+    "precip_mm": 0.05,
+    "precip_in": 0.0,
+    "humidity": 59,
+    "cloud": 89,
+    "feelslike_c": 29.5,
+    "feelslike_f": 85.1,
+    "windchill_c": 28.2,
+    "windchill_f": 82.7,
+    "heatindex_c": 29.8,
+    "heatindex_f": 85.7,
+    "dewpoint_c": 19.3,
+    "dewpoint_f": 66.7,
+    "vis_km": 10.0,
+    "vis_miles": 6.0,
+    "uv": 2.4,
+    "gust_mph": 16.6,
+    "gust_kph": 26.7,
+    "will_it_rain": 0,
+    "chance_of_rain": 17,
+    "will_it_snow": 0,
+    "chance_of_snow": 0,
+    "wetbulb_c": 22.0,
+    "wetbulb_f": 71.6
+  }
+}
