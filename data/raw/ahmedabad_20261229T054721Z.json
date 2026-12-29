@@ -1,0 +1,53 @@
+{
+  "location": {
+    "name": "Ahmedabad",
+    "region": "Gujarat",
+    "country": "India",
+    "lat": 23.0333,
+    "lon": 72.6167,
+    "tz_id": "Asia/Kolkata",
+    "localtime_epoch": 1798523241,
+    "localtime": "2026-12-29 11:17"
+  },
+  "current": {
+    "last_updated_epoch": 1798523100,
+    "last_updated": "2026-12-29 11:15",
+    "temp_c": 23.4,
+    "temp_f": 74.0,
+    "is_day": 1,
+    "condition": {
+      "text": "Smoky haze",
+      "icon": "//cdn.weatherapi.com/weather/64x64/day/149.png",
+      "code": 1036
+    },
+    "wind_mph": 8.1,
+    "wind_kph": 13.0,
+    "wind_degree": 39,
+    "wind_dir": "NE",
+    "pressure_mb": 1020.0,
+    "pressure_in": 30.11,
+    "precip_mm": 0.0,
+    "precip_in": 0.0,
+    "humidity": 41,
+    "cloud": 0,
+    "feelslike_c": 20.7,
+    "feelslike_f": 69.3,
+    "windchill_c": 23.4,
+    "windchill_f": 74.0,
+    "heatindex_c": 24.5,
+    "heatindex_f": 76.2,
+    "dewpoint_c": 9.3,
+    "dewpoint_f": 48.8,
+    "vis_km": 9.6,
+    "vis_miles": 5.0,
+    "uv": 4.4,
+    "gust_mph": 15.1,
+    "gust_kph": 24.4,
+    "will_it_rain": 0,
+    "chance_of_rain": 1,
+    "will_it_snow": 0,
+    "chance_of_snow": 0,
+    "wetbulb_c": 15.2,
+    "wetbulb_f": 59.3
+  }
+}
